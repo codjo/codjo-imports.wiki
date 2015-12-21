@@ -28,10 +28,10 @@ Inclusion de la définition ```datagen``` du module dans le ```pom.xml``` du pro
 ### Configuration SQL
 
 Il ne faut pas oublier de mettre les grants sur les tables de configuration : 
-{noformat}
+```
 grant select, insert, delete, update, references on PM_IMPORT_SETTINGS to ...
 grant select, insert, delete, update, references on PM_FIELD_IMPORT_SETTINGS to ...
-{noformat}
+```
 
 ### Configuration serveur
 Déclaration de la dépendance dans le ```pom.xml``` du projet
